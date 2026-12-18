@@ -44,15 +44,12 @@ conflict with `docs/browser/`.
 
 README screenshots live in [`docs/assets/readme/`](assets/readme/).
 
-The repository also includes:
+The [80-second narrated demo](../artifacts/demo-video/AURA-demo-complete-80s.mp4) is the canonical preview. It ships with the repository. See the [product tour](tour.md), [build guide](development.md), [narration](../artifacts/demo-video/AURA-FULL-DEMO-SCRIPT.md), [shot list](../artifacts/demo-video/AURA-FULL-DEMO-SHOT-LIST.md) and [live demo runbook](../artifacts/demo-video/LIVE-DEMO-RUNBOOK.md).
 
-- the [complete narrated product demo](../artifacts/demo-video/AURA-feature-complete-demo.mp4);
-- an [80-second narrated demo](../artifacts/demo-video/AURA-demo-complete-80s.mp4);
-- a [feature-complete silent product tour](../artifacts/demo-video/AURA-feature-complete-silent-master-1080p.mp4);
-- the [full narration script](../artifacts/demo-video/AURA-FULL-DEMO-SCRIPT.md)
-  and [shot list](../artifacts/demo-video/AURA-FULL-DEMO-SHOT-LIST.md);
-- the [live demonstration runbook](../artifacts/demo-video/LIVE-DEMO-RUNBOOK.md);
-- the [short-demo plan](../artifacts/demo-video/DEMO-PLAN.md).
+The longer cuts remain available in the original Git revision rather than the current checkout. No external video service is required.
+
+- [Long narrated walkthrough](https://github.com/Phloraxx/AURA/blob/30db98c422d03cb05afc28caee24b2e776e61ec6/artifacts/demo-video/AURA-feature-complete-demo.mp4)
+- [Silent edit master](https://github.com/Phloraxx/AURA/blob/30db98c422d03cb05afc28caee24b2e776e61ec6/artifacts/demo-video/AURA-feature-complete-silent-master-1080p.mp4)
 
 ## Documentation maintenance rule
 
